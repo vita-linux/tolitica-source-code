@@ -1,0 +1,58 @@
+<RCC>
+	<qresource prefix="/icons">
+		<file>resources/icons/tolitica-icon.png</file>
+		<file>resources/icons/logo_y2k.svg</file>
+		<file>resources/icons/logo_y2k.png</file>
+		<file>resources/icons/privacy-xray.svg</file>
+		<file>resources/icons/privacy-xray.png</file>
+		<file>resources/icons/generalSettings.svg</file>
+		<file>resources/icons/generalSettings.png</file>
+		<file>resources/icons/windows-theming.svg</file>
+		<file>resources/icons/windows-theming.png</file>
+		<file>resources/icons/vivaldi.svg</file>
+		<file>resources/icons/vivaldi_128.png</file>
+		<file>resources/icons/firefox.svg</file>
+		<file>resources/icons/firefox_128.png</file>
+		<file>resources/icons/brave.svg</file>
+		<file>resources/icons/brave.png</file>
+		<file>resources/icons/floorp.svg</file>
+		<file>resources/icons/floorp.png</file>
+		<file>resources/icons/zen.svg</file>
+		<file>resources/icons/zen.png</file>
+		<file>resources/icons/local-llm.svg</file>
+		<file>resources/icons/local-llm.png</file>
+		<file>resources/icons/flatpak.svg</file>
+		<file>resources/icons/flatpak.png</file>
+	</qresource>
+
+	<qresource prefix="/frontend-mechanics">
+		<file>resources/frontend-mechanics/sidebar-close.svg</file>
+		<file>resources/frontend-mechanics/sidebar-open.svg</file>
+		<file>resources/frontend-mechanics/harden.svg</file>
+		<file>resources/frontend-mechanics/settingsBtn.svg</file>
+		<file>resources/frontend-mechanics/backup_destination.svg</file>
+		<file>resources/frontend-mechanics/backup_destination.png</file>
+		<file>resources/frontend-mechanics/backup_schedule.svg</file>
+		<file>resources/frontend-mechanics/backup_schedule.png</file>
+		<file>resources/frontend-mechanics/backup_type.svg</file>
+		<file>resources/frontend-mechanics/backup_type.png</file>
+		<file>resources/frontend-mechanics/file_rules.svg</file>
+		<file>resources/frontend-mechanics/file_rules.png</file>
+		<file>resources/frontend-mechanics/backup_destination-legacy-new.svg</file>
+		<file>resources/frontend-mechanics/backup_destination-legacy-new.png</file>
+		<file>resources/frontend-mechanics/sidebar-close.png</file>
+		<file>resources/frontend-mechanics/sidebar-open.png</file>
+		<file>resources/frontend-mechanics/clean-cache-1.svg</file>
+		<file>resources/frontend-mechanics/clean-cache-1.png</file>
+		<file>resources/frontend-mechanics/update-system.svg</file>
+		<file>resources/frontend-mechanics/update-system.png</file>
+		<file>resources/frontend-mechanics/rm-un-pkgs.svg</file>
+		<file>resources/frontend-mechanics/rm-un-pkgs.png</file>
+		<file>resources/frontend-mechanics/rmDBlock.svg</file>
+		<file>resources/frontend-mechanics/rmDBlock.png</file>
+		<file>resources/frontend-mechanics/rankMirrors.svg</file>
+		<file>resources/frontend-mechanics/rankMirrors.png</file>
+		<file>resources/frontend-mechanics/pre-compile-pkgs.svg</file>
+		<file>resources/frontend-mechanics/pre-compile-pkgs.png</file>
+	</qresource>
+</RCC>

@@ -1,0 +1,9 @@
+/home/cachyos/Documents/Development/tolitica/build/CMakeFiles/tolitica-AntiSurveillance.dir
+/home/cachyos/Documents/Development/tolitica/build/CMakeFiles/edit_cache.dir
+/home/cachyos/Documents/Development/tolitica/build/CMakeFiles/rebuild_cache.dir
+/home/cachyos/Documents/Development/tolitica/build/CMakeFiles/list_install_components.dir
+/home/cachyos/Documents/Development/tolitica/build/CMakeFiles/install.dir
+/home/cachyos/Documents/Development/tolitica/build/CMakeFiles/install/local.dir
+/home/cachyos/Documents/Development/tolitica/build/CMakeFiles/install/strip.dir
+/home/cachyos/Documents/Development/tolitica/build/CMakeFiles/tolitica-AntiSurveillance_autogen_timestamp_deps.dir
+/home/cachyos/Documents/Development/tolitica/build/CMakeFiles/tolitica-AntiSurveillance_autogen.dir

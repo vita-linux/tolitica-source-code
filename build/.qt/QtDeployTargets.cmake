@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_tolitica-AntiSurveillance_FILE /home/cachyos/Documents/Development/tolitica/build/tolitica-AntiSurveillance)
+set(__QT_DEPLOY_TARGET_tolitica-AntiSurveillance_TYPE EXECUTABLE)
